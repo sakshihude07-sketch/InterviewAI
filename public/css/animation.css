@@ -1,0 +1,305 @@
+/* Floating Robot Animation */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-18px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Fade In from Bottom */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navbar Slide */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Background Glow */
+@keyframes glow {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+/* Card Floating */
+@keyframes cardFloat {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+
+}
+
+/* Apply Animations */
+
+nav{
+
+animation:slideDown .8s ease;
+
+}
+
+.left h4{
+
+animation:fadeUp .8s ease;
+
+}
+
+.left h1{
+
+animation:fadeUp 1s ease;
+
+}
+
+.left p{
+
+animation:fadeUp 1.2s ease;
+
+}
+
+.buttons{
+
+animation:fadeUp 1.4s ease;
+
+}
+
+.stats{
+
+animation:fadeUp 1.6s ease;
+
+}
+
+.right img{
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+.one,
+.two,
+.three{
+
+animation:glow 8s infinite ease-in-out;
+
+}
+
+.card{
+
+animation:fadeUp 1s ease;
+
+}
+
+.card:hover{
+
+animation:cardFloat 2s infinite;
+
+}
+@keyframes glowPulse{
+
+    0%{
+        transform:scale(1);
+        opacity:.7;
+    }
+
+    50%{
+        transform:scale(1.15);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:.7;
+    }
+
+}
+@keyframes robotGlow{
+
+    0%{
+        transform:scale(1);
+        filter:blur(0px);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-18px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+@keyframes robotSlide{
+
+0%{
+transform:translateX(0px);
+}
+
+25%{
+transform:translateX(20px);
+}
+
+50%{
+transform:translateX(0px);
+}
+
+75%{
+transform:translateX(-20px);
+}
+
+100%{
+transform:translateX(0px);
+}
+
+}
+@keyframes fadeLeft{
+
+from{
+
+opacity:0;
+
+transform:translateX(-70px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+@keyframes bgMove{
+
+from{
+
+transform:translateY(-20px);
+
+}
+
+to{
+
+transform:translateY(30px);
+
+}
+
+}
+
+@keyframes pulse{
+
+0%{
+
+box-shadow:0 0 0 rgba(22,199,132,.35);
+
+}
+
+50%{
+
+box-shadow:0 0 30px rgba(22,199,132,.7);
+
+}
+
+100%{
+
+box-shadow:0 0 0 rgba(22,199,132,.35);
+
+}
+
+}
+@keyframes popupFloat{
+
+0%{
+
+transform:translateY(20px);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+@keyframes gradientMove{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}

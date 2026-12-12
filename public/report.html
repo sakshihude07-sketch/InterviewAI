@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interview Report</title>
+
+    <link rel="stylesheet" href="css/report.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background">
+
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+
+</div>
+
+<div class="container">
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+
+            🤖 Interview<span>AI</span>
+
+        </div>
+
+        <button id="downloadBtn">
+
+            <i class="fa-solid fa-download"></i>
+
+            Download PDF
+
+        </button>
+
+    </header>
+
+    <!-- TOP CARD -->
+
+    <section class="hero">
+
+        <div>
+
+            <h1>
+
+                🎉 Interview Completed
+
+            </h1>
+
+            <p>
+
+                Congratulations!
+
+                Here is your AI generated performance report.
+
+            </p>
+
+        </div>
+
+        <div class="score-circle">
+
+            <svg>
+
+                <circle cx="90" cy="90" r="75"></circle>
+
+                <circle
+
+                    id="progressCircle"
+
+                    cx="90"
+
+                    cy="90"
+
+                    r="75">
+
+                </circle>
+
+            </svg>
+
+            <div class="score">
+
+                <h2 id="overallScore">
+
+                    0
+
+                </h2>
+
+                <span>/100</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- STATS -->
+
+    <section class="stats">
+
+        <div class="card">
+
+            <h3>Communication</h3>
+
+            <div class="bar">
+
+                <div id="commBar"></div>
+
+            </div>
+
+            <span id="commScore">0%</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Technical Knowledge</h3>
+
+            <div class="bar">
+
+                <div id="techBar"></div>
+
+            </div>
+
+            <span id="techScore">0%</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Confidence</h3>
+
+            <div class="bar">
+
+                <div id="confBar"></div>
+
+            </div>
+
+            <span id="confScore">0%</span>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Problem Solving</h3>
+
+            <div class="bar">
+
+                <div id="problemBar"></div>
+
+            </div>
+
+            <span id="problemScore">0%</span>
+
+        </div>
+
+    </section>
+
+    <!-- BADGE -->
+
+    <section class="badge-card">
+
+        <i class="fa-solid fa-award"></i>
+
+        <h2 id="badge">
+
+            Beginner
+
+        </h2>
+
+    </section>
+
+    <!-- REPORT -->
+
+    <section class="report-box">
+
+        <h2>
+
+            🤖 AI Feedback
+
+        </h2>
+
+        <pre id="reportText">
+
+Loading Report...
+
+        </pre>
+
+    </section>
+
+    <!-- BUTTONS -->
+
+    <section class="buttons">
+
+        <button id="dashboardBtn">
+
+            🏠 Dashboard
+
+        </button>
+
+        <button id="restartBtn">
+
+            🔁 New Interview
+
+        </button>
+
+    </section>
+
+</div>
+
+<li onclick="location.href='analytics.html'">
+    <i class="fa-solid fa-chart-pie"></i>
+    Analytics
+</li>
+
+<!-- Confetti -->
+
+<canvas id="confetti"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script type="module" src="js/report.js"></script>
+
+</body>
+
+</html>

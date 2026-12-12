@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | InterviewAI</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="circle one"></div>
+<div class="circle two"></div>
+<div class="circle three"></div>
+
+<div class="container">
+
+    <!-- Left Side -->
+
+    <div class="left-panel">
+
+            <div>🤖 AI Evaluation</div>
+
+            <div>📊 Smart Reports</div>
+
+            <div>🏆 Track Progress</div>
+
+        </div>
+
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="right-panel">
+
+        <div class="card">
+
+            <div class="tabs">
+
+                <button type="button" class="tab active" id="loginTab">
+
+                    Login
+
+                </button>
+
+                <button type="button" class="tab" id="registerTab">
+
+                    Register
+
+                </button>
+
+            </div>
+
+            <h2>Welcome Back 👋</h2>
+
+            <p>
+
+                Continue your AI interview journey.
+
+            </p>
+
+            <!-- Google -->
+
+            <button id="googleBtn" class="google-btn">
+
+    <img src="assets/google.png" alt="Google">
+
+    Continue with Google
+
+</button>
+
+            <div class="divider">
+
+                <span>OR</span>
+
+            </div>
+
+            <!-- Form -->
+
+            <form id="authForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name"
+                    style="display:none;"
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <div class="password-box">
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Password"
+                        required
+                    >
+
+                    <span id="togglePassword">
+
+                        👁
+
+                    </span>
+
+                </div>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password"
+                    style="display:none;"
+                >
+
+                <div class="options">
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Remember Me
+
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+
+                </div>
+
+                <button class="tab active" id="loginTab"></button>
+                    Login
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script type="module" src="js/login.js"></script>
+
+</body>
+
+</html>

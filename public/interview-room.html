@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InterviewAI | Interview Room</title>
+
+    <link rel="stylesheet" href="css/interview-room.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background">
+    <div class="circle one"></div>
+    <div class="circle two"></div>
+    <div class="circle three"></div>
+</div>
+
+<div class="dashboard">
+
+<!-- ========================= SIDEBAR ========================= -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <i class="fa-solid fa-robot"></i>
+
+        <h2>Interview<span>AI</span></h2>
+
+    </div>
+
+    <ul>
+
+        <li class="active">
+            <i class="fa-solid fa-microphone"></i>
+            Interview
+        </li>
+
+        <li>
+            <i class="fa-solid fa-chart-column"></i>
+            Progress
+        </li>
+
+        <li>
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            History
+        </li>
+
+        <li>
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </li>
+
+        <li id="logout">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- ========================= MAIN ========================= -->
+
+<main class="main">
+
+<!-- ================= TOP BAR ================= -->
+
+<div class="topbar">
+
+<div>
+
+<h1 id="greeting">
+
+Good Morning 👋
+
+</h1>
+
+<p>
+
+Question
+
+<span id="questionNo">1</span>
+
+of
+
+10
+
+</p>
+
+</div>
+
+<div class="top-right">
+
+<div class="timer">
+
+<i class="fa-regular fa-clock"></i>
+
+<span id="timer">
+
+15:00
+
+</span>
+
+</div>
+
+<div class="profile">
+
+<img
+src="assets/avatars/default-user.png"
+alt="User">
+
+<div>
+
+<h4 id="username">
+
+Loading...
+
+</h4>
+
+<p>
+
+Candidate
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= PROGRESS ================= -->
+
+<div class="progress-card">
+
+<div class="progress-info">
+
+<span>
+
+Interview Progress
+
+</span>
+
+<span id="progressText">
+
+10%
+
+</span>
+
+</div>
+
+<div class="progress-bar">
+
+<div
+class="progress-fill"
+id="progressFill">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= CONTENT ================= -->
+
+<div class="content">
+
+<!-- ================= LEFT PANEL ================= -->
+
+<div class="left-panel">
+
+<div class="coach-card">
+
+<img
+src="assets/robots/interview-ai.png"
+class="robot"
+alt="AI Coach">
+
+<h2>
+
+AI Interview Coach
+
+</h2>
+
+<p>
+
+Your AI interviewer is ready to conduct a professional interview.
+
+</p>
+
+<div class="status-box">
+
+<div class="status-dot"></div>
+
+<span id="status">
+
+Ready
+
+</span>
+
+</div>
+
+</div>
+
+<!-- Voice Animation -->
+
+<div class="voice-card">
+
+<h3>
+
+Voice Activity
+
+</h3>
+
+<div class="voice-wave">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+<p>
+
+Listening & Speaking Status
+
+</p>
+
+</div>
+
+<!-- Interview Stats -->
+
+<div class="mini-card">
+
+<h3>
+
+Today's Goal
+
+</h3>
+
+<div class="goal-circle">
+
+75%
+
+</div>
+
+<p>
+
+Complete this interview to maintain your streak.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- ================= RIGHT PANEL ================= -->
+
+<div class="right-panel">
+
+<div class="question-card">
+
+<div class="question-header">
+
+<h2>
+
+Current Question
+
+</h2>
+
+<div class="difficulty">
+
+Medium
+
+</div>
+
+</div>
+
+<div class="chat-container" id="chatContainer">
+
+<div class="message ai">
+
+<div class="avatar">
+
+🤖
+
+</div>
+
+<div class="bubble">
+
+Hello!
+
+Welcome to InterviewAI.
+
+I'm your AI interviewer.
+
+Let's begin your interview.
+
+Please introduce yourself.
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Answer Area -->
+
+<div class="answer-card">
+
+<h3>
+
+Your Answer
+
+</h3>
+
+<textarea
+id="answer"
+placeholder="Speak or type your answer here..."></textarea>
+
+<div class="controls">
+
+    <button id="micBtn" class="mic-btn">
+        <i class="fa-solid fa-microphone"></i>
+        Start Speaking
+    </button>
+
+    <button id="sendBtn">
+        Send Answer
+    </button>
+
+    <button id="nextBtn">
+        Next Question
+    </button>
+
+    <button id="endBtn">
+        End Interview
+    </button>
+
+</div>
+
+</div>
+                <!-- AI Thinking -->
+
+                <div class="thinking-card" id="thinkingCard">
+
+                    <div class="thinking-header">
+
+                        <div class="thinking-avatar">
+
+                            🤖
+
+                        </div>
+
+                        <div>
+
+                            <h3>InterviewAI</h3>
+
+                            <span>Analyzing your response...</span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="typing">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                </div>
+
+                <!-- Live Transcript -->
+
+                <div class="transcript-card">
+
+                    <div class="card-header">
+
+                        <h2>
+
+                            <i class="fa-solid fa-file-lines"></i>
+
+                            Live Transcript
+
+                        </h2>
+
+                    </div>
+
+                    <div
+                        class="transcript-box"
+                        id="transcriptBox">
+
+                        Your spoken answer will appear here...
+
+                    </div>
+
+                </div>
+
+                <!-- AI Tips -->
+
+                <div class="tips-card">
+
+                    <div class="card-header">
+
+                        <h2>
+
+                            <i class="fa-solid fa-lightbulb"></i>
+
+                            AI Interview Tips
+
+                        </h2>
+
+                    </div>
+
+                    <ul>
+
+                        <li>
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Speak clearly and confidently.
+
+                        </li>
+
+                        <li>
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Give practical examples whenever possible.
+
+                        </li>
+
+                        <li>
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Explain your thought process.
+
+                        </li>
+
+                        <li>
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Don't rush your answers.
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Floating AI Orb -->
+
+<div class="floating-ai">
+
+    <img
+        src="assets/robots/interview-ai.png"
+        alt="AI">
+
+</div>
+
+<li onclick="location.href='analytics.html'">
+    <i class="fa-solid fa-chart-pie"></i>
+    Analytics
+</li>
+
+<!-- Background Glow -->
+
+<div class="glow glow1"></div>
+
+<div class="glow glow2"></div>
+
+<!-- Scripts -->
+
+<script type="module" src="js/interview-room.js"></script>
+
+</body>
+
+</html>

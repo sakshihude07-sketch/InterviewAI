@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Interview Setup | InterviewAI</title>
+
+<link rel="stylesheet" href="css/interview-setup.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background">
+
+<div class="circle one"></div>
+
+<div class="circle two"></div>
+
+<div class="circle three"></div>
+
+</div>
+
+<div class="container">
+
+<div class="setup-card">
+
+<div class="logo">
+
+<i class="fa-solid fa-robot"></i>
+
+<h1>Interview<span>AI</span></h1>
+
+</div>
+
+<p class="subtitle">
+
+Configure your AI Interview
+
+</p>
+
+<!-- Role -->
+
+<div class="field">
+
+<label>
+
+<i class="fa-solid fa-user-tie"></i>
+
+Role
+
+</label>
+
+<select id="role">
+
+<option>Software Developer</option>
+
+<option>Frontend Developer</option>
+
+<option>Backend Developer</option>
+
+<option>Full Stack Developer</option>
+
+<option>Java Developer</option>
+
+<option>Python Developer</option>
+
+<option>React Developer</option>
+
+<option>Node.js Developer</option>
+
+</select>
+
+</div>
+
+<!-- Company -->
+
+<div class="field">
+
+<label>
+
+<i class="fa-solid fa-building"></i>
+
+Company
+
+</label>
+
+<select id="company">
+
+<option>Google</option>
+
+<option>Microsoft</option>
+
+<option>Amazon</option>
+
+<option>TCS</option>
+
+<option>Infosys</option>
+
+<option>Accenture</option>
+
+<option>Wipro</option>
+
+<option>Deloitte</option>
+
+</select>
+
+</div>
+
+<!-- Interview Type -->
+
+<div class="field">
+
+<label>
+
+<i class="fa-solid fa-comments"></i>
+
+Interview Type
+
+</label>
+
+<select id="type">
+
+<option>Technical</option>
+
+<option>HR</option>
+
+<option>Mixed</option>
+
+</select>
+
+</div>
+
+<!-- Difficulty -->
+
+<div class="field">
+
+<label>
+
+<i class="fa-solid fa-layer-group"></i>
+
+Difficulty
+
+</label>
+
+<select id="difficulty">
+
+<option>Easy</option>
+
+<option selected>Medium</option>
+
+<option>Hard</option>
+
+</select>
+
+</div>
+<!-- Company Preview -->
+
+<div class="preview-card">
+
+    <img
+        id="companyLogo"
+        src="https://logo.clearbit.com/google.com"
+        alt="Company Logo">
+
+    <div>
+
+        <h3 id="companyName">Google</h3>
+
+        <p>AI Interview Ready</p>
+
+    </div>
+
+</div>
+
+<!-- Summary -->
+
+<div class="summary">
+
+    <h3>Interview Summary</h3>
+
+    <div class="summary-item">
+
+        <span>Role</span>
+
+        <span id="roleText">Software Developer</span>
+
+    </div>
+
+    <div class="summary-item">
+
+        <span>Company</span>
+
+        <span id="companyText">Google</span>
+
+    </div>
+
+    <div class="summary-item">
+
+        <span>Interview</span>
+
+        <span id="typeText">Technical</span>
+
+    </div>
+
+    <div class="summary-item">
+
+        <span>Difficulty</span>
+
+        <span id="difficultyText">Medium</span>
+
+    </div>
+
+</div>
+
+<!-- Features -->
+
+<div class="features">
+
+    <div class="feature">
+
+        <i class="fa-solid fa-robot"></i>
+
+        <span>AI Generated Questions</span>
+
+    </div>
+
+    <div class="feature">
+
+        <i class="fa-solid fa-microphone"></i>
+
+        <span>Voice Interview</span>
+
+    </div>
+
+    <div class="feature">
+
+        <i class="fa-solid fa-chart-line"></i>
+
+        <span>Performance Report</span>
+
+    </div>
+
+    <div class="feature">
+
+        <i class="fa-solid fa-file-lines"></i>
+
+        <span>Detailed Analytics</span>
+
+    </div>
+
+</div>
+
+<!-- Buttons -->
+
+<div class="buttons">
+
+    <button id="backBtn" class="secondary">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Dashboard
+
+    </button>
+
+    <button id="startBtn" class="primary">
+
+        <i class="fa-solid fa-play"></i>
+
+        Start AI Interview
+
+    </button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/interview-setup.js" type="module"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interview Setup | InterviewAI</title>
+
+    <link rel="stylesheet" href="css/interview.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- LEFT PANEL -->
+
+        <div class="left">
+
+            <h1>Start Your AI Interview</h1>
+
+            <p>
+
+                Practice real interview scenarios powered by AI.
+
+                Improve communication skills and technical confidence
+                before your actual interview.
+
+            </p>
+
+            <div class="feature">
+
+                <i class="fa-solid fa-user-check"></i>
+
+                Choose Role & Experience
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fa-solid fa-microphone-lines"></i>
+
+                Smart Voice Interview
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                AI Performance Analytics
+
+            </div>
+
+            <div class="feature">
+
+                <i class="fa-solid fa-brain"></i>
+
+                Instant AI Feedback
+
+            </div>
+
+            <img src="assets/robot.png" class="robot">
+
+        </div>
+
+
+
+        <!-- RIGHT PANEL -->
+
+        <div class="right">
+
+            <div class="top">
+
+                <h2>Interview Setup</h2>
+
+                <button id="logoutBtn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </button>
+
+            </div>
+
+            <div class="form">
+
+                <select id="jobRole">
+
+    <option value="">Select Job Role</option>
+
+    <optgroup label="💻 Software Development">
+
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Full Stack Developer</option>
+        <option>Software Engineer</option>
+        <option>Java Developer</option>
+        <option>Python Developer</option>
+        <option>C++ Developer</option>
+        <option>Android Developer</option>
+        <option>iOS Developer</option>
+
+    </optgroup>
+
+    <optgroup label="🤖 Artificial Intelligence">
+
+        <option>AI Engineer</option>
+        <option>Machine Learning Engineer</option>
+        <option>Data Scientist</option>
+        <option>Computer Vision Engineer</option>
+
+    </optgroup>
+
+    <optgroup label="☁ Cloud & DevOps">
+
+        <option>Cloud Engineer</option>
+        <option>DevOps Engineer</option>
+        <option>Site Reliability Engineer</option>
+
+    </optgroup>
+
+    <optgroup label="🛡 Cyber Security">
+
+        <option>Cyber Security Analyst</option>
+        <option>Ethical Hacker</option>
+        <option>Security Engineer</option>
+
+    </optgroup>
+
+    <optgroup label="📊 Data">
+
+        <option>Data Analyst</option>
+        <option>Business Analyst</option>
+        <option>Database Administrator</option>
+
+    </optgroup>
+
+    <optgroup label="🎨 Design">
+
+        <option>UI Designer</option>
+        <option>UX Designer</option>
+        <option>Product Designer</option>
+
+    </optgroup>
+
+    <optgroup label="📱 Testing">
+
+        <option>QA Engineer</option>
+        <option>Automation Tester</option>
+        <option>Manual Tester</option>
+
+    </optgroup>
+
+</select>
+                <label>Job Description</label>
+
+                <textarea placeholder="Describe the job role..."></textarea>
+
+                <div class="two">
+
+                    <div>
+
+                       <select id="interviewType">
+
+                        
+
+                            <option>Technical Interview</option>
+
+                            <option>HR Interview</option>
+
+                            <option>Behavioral Interview</option>
+
+                            <option>Mixed Interview</option>
+
+                        </select>
+
+                    </div>
+
+                    <div>
+
+                        <select id="experience">
+
+                        
+
+                            <option>Fresher</option>
+
+                            <option>1-2 Years</option>
+
+                            <option>2-5 Years</option>
+
+                            <option>5+ Years</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                
+                <!-- ================= Upload Resume ================= -->
+
+<div class="upload-section">
+
+    <h3>Upload Resume</h3>
+
+    <div class="upload-box">
+
+        <div class="upload-icon">
+            <i class="fa-solid fa-file-arrow-up"></i>
+        </div>
+
+        <h3 id="uploadTitle">Drag & Drop Resume</h3>
+
+        <p id="uploadText">
+            PDF, DOC, DOCX, JPG or PNG
+        </p>
+
+        <input
+            type="file"
+            id="resume"
+            hidden
+            accept=".pdf,.doc,.doc,.docx,.png,.jpg,.jpeg"
+        >
+
+        <button
+            class="browse-btn"
+            onclick="document.getElementById('resume').click()">
+
+            Browse Resume
+
+        </button>
+
+        <div
+            class="progress-area"
+            id="progressArea">
+
+            <div class="progress-bar">
+
+                <div
+                    class="progress-fill"
+                    id="progressFill">
+
+                </div>
+
+            </div>
+
+            <span id="progressText">
+
+                0%
+
+            </span>
+
+        </div>
+
+        <p
+            id="uploadError"
+            class="upload-error">
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ================= Resume Analysis ================= -->
+
+<div
+    class="resume-analysis"
+    id="analysisCard">
+
+    <h2>🤖 Resume Analysis</h2>
+
+    <!-- Loading -->
+
+    <div
+        id="analysisLoader"
+        class="analysis-loader">
+
+        <div class="loader"></div>
+
+        <p id="loaderText">
+
+            AI is analyzing your resume...
+
+        </p>
+
+    </div>
+
+    <!-- Result -->
+
+    <div id="analysisResult">
+
+        <div class="analysis-row">
+
+            <strong>Recommended Role</strong>
+
+            <span id="detectedRole">
+
+                Frontend Developer
+
+            </span>
+
+        </div>
+
+        <div class="analysis-row">
+
+            <strong>Resume Score</strong>
+
+            <span id="resumeScore">
+
+                88%
+
+            </span>
+
+        </div>
+
+        <div class="analysis-row">
+
+            <strong>Projects Found</strong>
+
+            <span>
+
+                2
+
+            </span>
+
+        </div>
+
+        <h4>
+
+            Detected Skills
+
+        </h4>
+
+        <div class="skill-tags">
+
+        </div>
+
+        <h4 style="margin-top:20px;">
+
+            💡 AI Suggestions
+
+        </h4>
+
+        <ul class="suggestions">
+
+        </ul>
+
+    </div>
+
+</div>
+
+<!-- ================= Start Interview ================= -->
+
+<button
+    id="startInterview"
+    class="start-btn">
+
+    🚀 Start Interview
+
+</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="js/interview.js"></script>
+
+</body>
+
+</html>

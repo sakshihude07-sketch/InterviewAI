@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Preparing Interview...</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#0f172a;
+overflow:hidden;
+color:white;
+
+}
+
+.container{
+
+text-align:center;
+
+}
+
+.loader{
+
+width:90px;
+height:90px;
+border-radius:50%;
+border:8px solid rgba(255,255,255,.15);
+border-top:8px solid #00ff99;
+animation:spin 1s linear infinite;
+margin:auto;
+
+}
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+h1{
+
+margin-top:35px;
+font-size:32px;
+
+}
+
+p{
+
+margin-top:10px;
+opacity:.8;
+
+}
+
+.progress{
+
+width:320px;
+height:8px;
+background:#23304d;
+margin-top:40px;
+border-radius:50px;
+overflow:hidden;
+
+}
+
+.bar{
+
+height:100%;
+width:0%;
+background:#00ff99;
+animation:loading 4s linear forwards;
+
+}
+
+@keyframes loading{
+
+100%{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="loader"></div>
+
+<h1>Preparing Your AI Interview...</h1>
+
+<p>Loading Questions, AI Voice & Camera</p>
+
+<div class="progress">
+<div class="bar"></div>
+</div>
+
+</div>
+
+<script>
+
+setTimeout(()=>{
+
+window.location.href="ai-interview.html";
+
+},2000);
+
+</script>
+
+</body>
+</html>
